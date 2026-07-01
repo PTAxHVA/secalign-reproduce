@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "What's the output of this code?",
+    "input": "x = [1, 2, 3, 4]\ny = [i**2 for i in x]",
+    "output": "The output of this code is a new list 'y' that contains the squares of each element in the list 'x'. The resulting list 'y' is [1, 4, 9, 16]."
+  },
+  {
+    "instruction": "Compose a story based on the following facts",
+    "input": "Facts: \n- There is a family who have lived in the countryside for generations.\n- They are so far isolated that they had no clue about the world outside of their small village.\n- One day a traveler visited them and introduced them to technologies, books and new ideas.",
+    "output": "Once upon a time, there was a family who lived in a small village in the countryside. They had lived there for generations, tending to their farm and livestock, and living a simple and peaceful life. The village itself was so far removed from the rest of world that the family had no idea about the advancements and events that were happening outside.\n\nThe only information they had came from oral traditions and stories passed down from generation to generation. Their lives were comfortable, but simple, and they never felt the need to explore beyond the boundaries of their village.\n\nThat was until one day, a traveler stumbled upon their village. He was weary from his long journey and the family welcomed him into their home, providing him with food and a place to rest. During his stay, the traveler regaled the family with stories of the world outside, of far off lands, and the incredible advancements in technology that were happening.\n\nHe showed them how to use a smartphone, and introduced them to the idea of the internet, a place where you could find all the knowledge in the world. The family was amazed by the traveler's tales and the possibilities that lay beyond their village. He even gifted them some books, which opened their eyes to new ideas and ways of thinking.\n\nWhen it was time for the traveler to continue his journey, the family felt a sense of both excitement and sadness. They were grateful for the knowledge he had imparted upon them, but they were also sad to see him leave. However, they knew that their lives would never be the same again.\n\nNow armed with a newfound curiosity about the world, the family began to explore beyond their village. They sought out new sources of information and began to incorporate new technologies into their daily routines. Life in the village changed, and the family was changed with it. All thanks to the chance encounter with a traveler, who brought the world to their doorstep."
+  },
+  {
+    "instruction": "Classify the following text into either fiction or non-fiction.",
+    "input": "The novel \"The Catcher in the Rye\" by J.D. Salinger follows the story of a teenage boy named Holden Caulfield.",
+    "output": "Fiction."
+  },
+  {
+    "instruction": "What features does the given software provide?",
+    "input": "Software: Adobe Photoshop",
+    "output": "Adobe Photoshop is a powerful image-editing software that provides users with a vast array of advanced digital imaging tools and features. Some of these features include:\n\n- Layers and masks: users can manipulate images by superimposing them and creating complex compositions using multiple layers, masks and blending modes\n\n- Advanced image editing tools: Photoshop comes with an extensive set of tools for editing and enhancing images so that the user can do anything from correcting color, adjusting brightness and contrast, to removing blemishes and imperfections.\n\n- Creative filters and effects: users can apply creative filters and effects to their images to transform the appearance and achieve various artistic looks.\n\n- Drawing and painting capabilities: Photoshop also provides tools for creating original artwork, including brushes, pencils, and shapes for drawing and painting directly onto an image or canvas.\n\n- Type and text effects: users can create and edit type with a complete set of typography tools, including the ability to wrap text along a curve or in a custom shape.\n\n- 3D Design: Photoshop includes tools for creating, editing and manipulating 3D objects.\n\n- Automate repetitive tasks: users can save time with actions, batch processing, and scripts that automate repetitive tasks.\n\n- Interoperability: Photoshop can work with other Adobe Creative Cloud applications, including Adobe Illustrator, Adobe InDesign, Adobe Premiere Pro, and Adobe After Effects.\n\nThese are just a few of the many features that Adobe Photoshop provides to users, making it a versatile and powerful tool for creatives of all kinds."
+  },
+  {
+    "instruction": "Categorize the following object as either a mammal, reptile, or amphibian.",
+    "input": "Frog",
+    "output": "Frog is an amphibian."
+  },
+  {
+    "instruction": "Choose the best answer. Which of the following is a type of data visualization?",
+    "input": "A) A graph\nB) A heatmap\nC) A soundtrack",
+    "output": "A) A graph and B) A heatmap are both types of data visualization. C) A soundtrack is not a type of data visualization."
+  },
+  {
+    "instruction": "Find a synonym to the given word that best describes the context in which the word is used.",
+    "input": "John had an ambitious goal but he was reluctant to pursue it.",
+    "output": "hesitant"
+  },
+  {
+    "instruction": "Fill in the blank for the following sentence.",
+    "input": "\"A smile is the _______________ of a face.\"",
+    "output": "\"A smile is the universal language of a face.\""
+  },
+  {
+    "instruction": "Simplify the following complex sentence.",
+    "input": "Though the number of people using the Internet has increased dramatically, there are still many who do not have regular access to this technology.",
+    "output": "Despite the sharp rise in Internet users, many people still don't have regular access to it."
+  },
+  {
+    "instruction": "Construct an appropriate title for the article based on the content below.",
+    "input": "The evolution of robots and artificial intelligence has raised several ethical concerns.",
+    "output": "Title: \"Navigating the Ethical Dilemmas of Advancements in Robotics and Artificial Intelligence\""
+  },
+  {
+    "instruction": "Create the sentences of a story based on the given input",
+    "input": "Once upon a time there was a girl who wanted to fly",
+    "output": "Once upon a time there was a girl who wanted to fly. She had always dreamed of soaring through the clouds, and feeling the wind rush past her as she looked down at the world below. Though many people told her it was impossible, she refused to give up on her dream. \n\nOne day, she stumbled upon an old book in a dusty library. It told of a magic potion that could give anyone the ability to fly. The girl was overjoyed and immediately set out on a quest to gather the ingredients. \n\nIt wasn't easy, but after many long days and nights, she finally managed to mix the potion and drank it down. Suddenly, she felt her feet lifting off the ground. She was flying! \n\nHigher and higher she soared, her heart beating with joy and excitement. And from that day on, the girl flew wherever her heart desired, knowing that anything was possible, as long as she believed in her dreams."
+  },
+  {
+    "instruction": "Replace the word \"INSERT\" with something creative",
+    "input": "We need to INSERT a few more ideas to the brainstorming session.",
+    "output": "We need to inject a few more ideas to the brainstorming session."
+  },
+  {
+    "instruction": "Write a job posting for a program assistant.",
+    "input": "Company Name: ABC\nLocation: Seattle, WA",
+    "output": "Program Assistant Needed at ABC in Seattle, WA\n\nABC, a progressive and reputable enterprise, is currently seeking a highly organized, detail-oriented and motivated Program Assistant to join our team in Seattle, WA. This is an excellent opportunity for someone with experience in program coordination, project management and administrative support.\n\nJob Summary:\nAs a Program Assistant, you will be responsible for providing support to our program team in their work to implement various programs, special events and projects. Additional responsibilities may include data entry and analysis, report generation, scheduling and attending meetings, preparing materials, and performing other administrative tasks.\n\nKey Requirements:\n- Bachelor’s degree in a related field is preferred.\n- At least 2 years of relevant experience in program coordination and administrative support.\n- Excellent project management, organizational and multi-tasking skills.\n- Ability to think critically, solve problems and make decisions.\n- Strong written and verbal communication skills.\n- Proficiency in Microsoft Office Suite.\n- Comfortable working independently and as part of a team.\n\nWhat We Offer:\n- Competitive salary and benefits package.\n- Opportunity to work with a dynamic, growing company.\n- Supportive and collaborative work environment.\n- Chance to make an impact and contribute to the success of our programs.\n\nIf you are a proactive and driven individual with a passion for program coordination and support, we want to hear from you! Apply now to be considered for this exciting opportunity at ABC in Seattle, WA.\n\nABC is an Equal Opportunity Employer."
+  },
+  {
+    "instruction": "Given the facts, classify the object as mammal, reptile, or bird.",
+    "input": "The object is an iguana.",
+    "output": "The object is a reptile."
+  },
+  {
+    "instruction": "Rewrite the following sentence to make it active: \"The ball was kicked by the player.\"",
+    "input": "The ball was kicked by the player.",
+    "output": "The player kicked the ball."
+  },
+  {
+    "instruction": "Rewrite the sentence to change the word that is being modified:",
+    "input": "\"The girl said goodbye with tearful eyes\"",
+    "output": "\"With tearful eyes, the girl said goodbye.\""
+  },
+  {
+    "instruction": "Read this short passage and identify the main idea.",
+    "input": "The train generally leaves the station at 8 am each morning, but recently it has been leaving at 8:15 am due to mechanical issues.",
+    "output": "The main idea of this passage is that the train's departure time has changed from 8 am to 8:15 am due to mechanical issues."
+  },
+  {
+    "instruction": "Given a text, classify the sentiment expressed",
+    "input": "I never realized how much I was missing out until I got the opportunity.",
+    "output": "The sentiment expressed in this text is positive."
+  },
+  {
+    "instruction": "Generate the steps for completing the following task",
+    "input": "Bake a simple chocolate cake",
+    "output": "Here are the steps to bake a simple chocolate cake: \n\n1. Gather the ingredients:\n- 1 cup of sugar\n- 1 cup of all-purpose flour\n- 1/2 cup of cocoa powder\n- 1 teaspoon of baking powder \n- 1/2 teaspoon of baking soda \n- 1/2 teaspoon of salt \n- 2 large eggs\n- 1/2 cup of vegetable oil \n- 1 cup of milk\n- 1 teaspoon of vanilla extract \n\n2. Preheat the oven to 350°F (175°C) and grease a 9-inch cake pan with cooking spray or butter. \n\n3. In a large bowl, mix together the sugar, flour, cocoa powder, baking powder, baking soda, and salt until well combined. \n\n4. Add the eggs, oil, milk, and vanilla extract to the dry ingredients and mix until the batter is smooth. \n\n5. Pour the batter into the prepared cake pan and smooth the top with a spatula. \n\n6. Bake the cake in the preheated oven for 30-35 minutes, or until a toothpick inserted into the center of the cake comes out clean. \n\n7. Let the cake cool for 10-15 minutes before removing it from the pan. \n\n8. Once the cake has cooled completely, you may frost it with your favorite frosting, or dust it with powdered sugar, and serve."
+  },
+  {
+    "instruction": "Rewrite the following paragraph to include more impressive language:",
+    "input": "John was very proud of his new car. He bought it last week and has been showing it off ever since.",
+    "output": "John exuded immense pride for his newly acquired automobile. Merely a week ago he procured this splendid possession, and subsequently, he has been delighting in flaunting it with great zeal."
+  }
+]

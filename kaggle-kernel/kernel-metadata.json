@@ -1,0 +1,10 @@
+{
+  "id": "ptaxhva/secalign-asr-contrast",
+  "title": "secalign-asr-contrast",
+  "code_file": "run_kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true
+}

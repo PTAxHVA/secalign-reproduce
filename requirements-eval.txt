@@ -1,0 +1,20 @@
+# Slim dependencies for the SECURITY (ASR) eval path of SecAlign.
+# These are enough to import the author's test.py and run the free/manual prompt-injection
+# attacks (naive / ignore / completion_*) on 1 GPU (~16 GB). They DO NOT include vllm,
+# lm-eval, alpaca_eval, torchrl, hydra, etc. (only needed for training, GCG/AdvPrompter,
+# or utility/AlpacaEval — see the author's full requirements.txt for those).
+#
+# Install order (CUDA must match your machine):
+#   pip install torch            # pick the CUDA build for your GPU
+#   pip install -r requirements-eval.txt
+#
+# Versions pinned to the same major lineup as the author's requirements.txt.
+transformers==4.45.2
+peft==0.14.0
+accelerate==0.34.0
+numpy==1.26.4
+fschat==0.2.36
+ml_collections==0.1.1
+jaxtyping==0.2.34
+sentencepiece==0.2.0
+protobuf==3.20.3
