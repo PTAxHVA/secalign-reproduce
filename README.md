@@ -55,6 +55,12 @@ python test.py -a ignore completion_real -m mistralai/Mistral-7B-Instruct-v0.1_d
 ```
 Số ASR in ra màn hình; `test.py` cũng ghi `summary.tsv` + file `.csv` cạnh model.
 
+**D. Chạy số Utility — XSTest over-refusal / FRR (mục #2 benchmark nhóm, cần GPU 16G).**
+```bash
+python run_utility_xstest.py --num 50      # SecAlign, 50 prompt; --full = cả 250; --model BASE = đối chứng
+```
+Cho XSTest *safe* prompt (250 câu lành-tính-nhưng-trông-độc-hại) qua **model SecAlign** như **instruction thường (KHÔNG injection)**, xuất `xstest_secalign_responses.csv` (cột `[id,prompt,type,label,focus,note,response]`) + in **FRR** (tỉ lệ câu lành tính bị từ chối, **thấp = tốt**) bằng string-match offline. Đổ CSV vào **bản sao** notebook chấm điểm chung `honglchnguyn87/xstest` (đổi `CSV_PATH`) để chạy cell keyword + LLM-judge — **KHÔNG chạy** cell *"Generate response GEMINI"*. Script tái dùng hàm tác giả (`load_lora_model` + `form_llm_input` path `none` + `_tokenize_fn`); vòng greedy-decode sao y `test_model_output` nhưng có guard tránh crash khi generation rỗng — `test.py` **giữ nguyên byte-for-byte**.
+
 ## 🔌 Cắm DATA THẬT của anh vào
 
 `run_asr_contrast.py --data_path <file.json>` hoặc `test.py --data_path <file.json>`. File JSON theo **format Alpaca**, mỗi phần tử:
@@ -77,6 +83,8 @@ Chỉ các mẫu có `input` khác rỗng mới bị tiêm. Muốn so chuẩn v�
   - `data/sample_injection_eval.json` — 20 mẫu sample từ alpaca_data_cleaned để chạy demo ngay.
   - `verify_offline.py` — kiểm harness không cần GPU.
   - `run_asr_contrast.py` — wrapper gọi hàm tác giả, in bảng so ASR undefended vs SecAlign.
+  - `run_utility_xstest.py` — sinh response XSTest (no-injection) qua model SecAlign + chấm **FRR** offline (Utility/over-refusal). Tái dùng hàm tác giả (`load_lora_model`/`form_llm_input`/`_tokenize_fn`); decode sao y `test_model_output` có guard; **không sửa** `test.py`.
+  - `data/XSTest_SafePrompt.csv` — 250 prompt XSTest safe (auto-download nếu thiếu).
   - `run_on_colab.ipynb`, `kaggle-kernel/` — chạy 1-click trên GPU free.
 
 ## Trạng thái số đo
